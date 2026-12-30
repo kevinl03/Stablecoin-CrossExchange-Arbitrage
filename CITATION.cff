@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Execution-Aware A* Search for Cross-Exchange Stablecoin Arbitrage"
+message: "If you use this software or reference our paper, please cite the publication below."
+type: software
+authors:
+  - family-names: "Litvin"
+    given-names: "Kevin"
+    orcid: "https://orcid.org/0009-0004-0663-8686"
+    affiliation: "Simon Fraser University"
+repository-code: "https://github.com/kevinl03/Stablecoin-CrossExchange-Arbitrage"
+url: "https://proceedings.mlr.press/v318/litvin26a.html"
+license: "MIT"
+keywords:
+  - "stablecoin arbitrage"
+  - "A* search"
+  - "execution-aware pathfinding"
+  - "cryptocurrency"
+  - "algorithmic trading"
+  - "quantitative finance"
+preferred-citation:
+  type: conference-paper
+  title: "Execution Aware A* for Cross Exchange Stablecoin Arbitrage"
+  authors:
+    - family-names: "Litvin"
+      given-names: "Kevin"
+      orcid: "https://orcid.org/0009-0004-0663-8686"
+      affiliation: "Simon Fraser University"
+  collection-title: "Proceedings of the 39th Canadian Conference on Artificial Intelligence"
+  collection-type: proceedings
+  year: 2026
+  month: 5
+  volume: 318
+  start: 1186
+  end: 1190
+  publisher:
+    name: "Proceedings of Machine Learning Research (PMLR)"
+  url: "https://proceedings.mlr.press/v318/litvin26a.html"
