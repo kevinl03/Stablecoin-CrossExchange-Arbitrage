@@ -2,13 +2,14 @@
 
 **Kevin Litvin** -- Simon Fraser University
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-red.svg)](docs/latex/StablecoinArbitrage_GSS2026/Execution_Aware_A_Star_Search_for_Cross_Exchange_Stablecoin_Arbitrage_GSS2026.pdf)
-[![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Paper](https://img.shields.io/badge/PMLR-318%3A1186--1190-005A9C?style=flat)](https://proceedings.mlr.press/v318/litvin26a.html)
+[![PDF Download](https://img.shields.io/badge/Paper-PDF-red.svg)](https://raw.githubusercontent.com/mlresearch/v318/main/assets/litvin26a/litvin26a.pdf)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pk0dHUcAAAAJ&citation_for_view=pk0dHUcAAAAJ:u5HHmVD_uO8C)
 
-> **[Read the Paper (PDF)](docs/latex/StablecoinArbitrage_GSS2026/Execution_Aware_A_Star_Search_for_Cross_Exchange_Stablecoin_Arbitrage_GSS2026.pdf)**
+> **[Download Paper (PMLR PDF)](https://raw.githubusercontent.com/mlresearch/v318/main/assets/litvin26a/litvin26a.pdf)** | **[PMLR Proceedings Publication](https://proceedings.mlr.press/v318/litvin26a.html)** | **[Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pk0dHUcAAAAJ&citation_for_view=pk0dHUcAAAAJ:u5HHmVD_uO8C)**
 >
-> Published at the Canadian AI 2026 Graduate Student Symposium (GSS).
+> Published in *Proceedings of the 39th Canadian Conference on Artificial Intelligence (Canadian AI 2026)*, PMLR 318:1186–1190 [0.1.5, cite: 1].
+
 
 ---
 
@@ -119,12 +120,15 @@ See the paper for full experimental comparison across 7,200 search instances.
 If you use this code or build on this work, please cite:
 
 ```bibtex
-@inproceedings{litvin2026execution,
-  title     = {Execution-Aware {A*} Search for Cross-Exchange Stablecoin Arbitrage},
-  author    = {Litvin, Kevin},
-  booktitle = {Proceedings of the 39th Canadian Conference on Artificial Intelligence,
-               Graduate Student Symposium (Canadian AI GSS)},
-  year      = {2026}
+@InProceedings{pmlr-v318-litvin26a,
+author = {Litvin, Kevin},
+booktitle = {Proceedings of the 39th Canadian Conference on Artificial Intelligence},
+month = may,
+pages = {1186--1190},
+publisher = {Proceedings of Machine Learning Research (PMLR)},
+title = {{Execution Aware A* for Cross Exchange Stablecoin Arbitrage}},
+url = {https://proceedings.mlr.press/v318/litvin26a.html},
+year = {2026}
 }
 ```
 
