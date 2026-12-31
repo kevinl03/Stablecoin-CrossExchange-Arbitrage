@@ -120,7 +120,7 @@ See the paper for full experimental comparison across 7,200 search instances.
 If you use this code or build on this work, please cite:
 
 ```bibtex
-@inproceedings{Litvin_Execution_Aware_A_2026,
+@InProceedings{pmlr-v318-litvin26a,
 author = {Litvin, Kevin},
 booktitle = {Proceedings of the 39th Canadian Conference on Artificial Intelligence},
 month = may,
