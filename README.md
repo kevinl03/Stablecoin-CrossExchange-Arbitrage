@@ -119,12 +119,15 @@ See the paper for full experimental comparison across 7,200 search instances.
 If you use this code or build on this work, please cite:
 
 ```bibtex
-@inproceedings{litvin2026execution,
-  title     = {Execution-Aware {A*} Search for Cross-Exchange Stablecoin Arbitrage},
-  author    = {Litvin, Kevin},
-  booktitle = {Proceedings of the 39th Canadian Conference on Artificial Intelligence,
-               Graduate Student Symposium (Canadian AI GSS)},
-  year      = {2026}
+@inproceedings{Litvin_Execution_Aware_A_2026,
+author = {Litvin, Kevin},
+booktitle = {Proceedings of the 39th Canadian Conference on Artificial Intelligence},
+month = may,
+pages = {1186--1190},
+publisher = {Proceedings of Machine Learning Research (PMLR)},
+title = {{Execution Aware A* for Cross Exchange Stablecoin Arbitrage}},
+url = {https://proceedings.mlr.press/v318/litvin26a.html},
+year = {2026}
 }
 ```
 
